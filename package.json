@@ -4,7 +4,7 @@
   "version": "0.15.0",
   "type": "module",
   "scripts": {
-    "dev": "react-router dev",
+    "dev": "react-router dev --host",
     "build": "react-router build",
     "start": "react-router serve",
     "cli": "node --env-file-if-exists=.env --import tsx cli/index.ts",
